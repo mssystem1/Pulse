@@ -79,6 +79,6 @@ export function createOkxPaymentMiddleware(cfg: AppConfig): RequestHandler {
       testnet: String(cfg.X402_NETWORK).includes("1952"),
     },
     undefined,
-    true,
+    false,
   );
 }
